@@ -1,6 +1,6 @@
 {
     "name": "@worldwideview/wwv-plugin-railway-stations",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "WorldWideView plugin — Railway station locations worldwide",
     "main": "dist/frontend.mjs",
     "files": [
